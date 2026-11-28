@@ -5,9 +5,6 @@
 
 
 
-בטח אחי! הנה **`README.md`** מקצועי, חד ונקי ל-GitHub — פשוט תעתיק, שים את הצילום מסך ב-`assets/screenshot.png`, ותדחוף לריפו! 🚀
-
-```markdown
 # VulkanPhoto Studio
 
 ![Rust](https://img.shields.io/badge/Rust-Pure_Native-orange?style=flat-square&logo=rust)
