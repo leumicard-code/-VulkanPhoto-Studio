@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=VulkanPhoto Studio
+GenericName=GPU Photo Editor & Color Grading Lab
+Comment=Real-Time Vulkan GPU Photo Viewer & Color Grading Lab with 256-LUT Tone Curve, Split Toning & Compute Histogram
+Exec=vulkanphoto-studio %F
+Icon=io.github.leumicard_code.VulkanPhotoStudio
+Terminal=false
+Categories=Graphics;Photography;RasterGraphics;Viewer;
+Keywords=photo;image;editor;vulkan;gpu;color;grading;histogram;crop;tone;
+MimeType=image/png;image/jpeg;image/webp;image/bmp;image/tiff;
+StartupNotify=true

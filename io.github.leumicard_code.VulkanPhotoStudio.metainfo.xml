@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.leumicard_code.VulkanPhotoStudio</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT</project_license>
+  <name>VulkanPhoto Studio</name>
+  <summary>Real-Time Vulkan GPU Photo Viewer &amp; Color Grading Lab</summary>
+  <description>
+    <p>
+      VulkanPhoto Studio V2 is a hardware-accelerated photo viewer and real-time color grading lab
+      powered by Rust, wgpu, and Vulkan WGSL shaders.
+    </p>
+    <ul>
+      <li>Real-time 256-LUT Tone Curve, Exposure, Contrast, Highlights/Shadows &amp; Split Toning</li>
+      <li>Zero-lag Vulkan Compute RGB + Luma Histogram &amp; One-Click GPU Auto-Enhance</li>
+      <li>Interactive Crop with aspect presets, 90-degree Rotate &amp; Flip, Zoom-to-Cursor &amp; Live Eyedropper</li>
+      <li>Full PNG alpha transparency preservation with checkerboard preview &amp; full-resolution GPU export</li>
+      <li>Undo/Redo history, custom JSON presets, and background-threaded Thumbnail Filmstrip</li>
+    </ul>
+  </description>
+  <launchable type="desktop-id">io.github.leumicard_code.VulkanPhotoStudio.desktop</launchable>
+  <developer id="io.github.leumicard_code">
+    <name>Shay Kadosh</name>
+  </developer>
+  <provides>
+    <binary>vulkanphoto-studio</binary>
+  </provides>
+  <releases>
+    <release version="2.0.0" date="2026-11-27">
+      <description>
+        <p>VulkanPhoto Studio V2.0 release with GPU Tone Curve, Split Toning, Interactive Crop, Compute Histogram Auto-Enhance, Undo/Redo, Presets, and Filmstrip.</p>
+      </description>
+    </release>
+  </releases>
+  <content_rating type="oars-1.1" />
+</component>
