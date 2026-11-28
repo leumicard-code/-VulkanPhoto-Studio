@@ -1,5 +1,10 @@
 # -VulkanPhoto-Studio
 
+<img width="260" height="100" alt="Vulkan_100px_Dec16" src="https://github.com/user-attachments/assets/b790726a-282b-4f36-a2f6-e6e92bde55b4" />
+<img width="1256" height="1017" alt="image" src="https://github.com/user-attachments/assets/3fb8e714-ce20-469f-b8a9-cd5179825054" />
+
+
+
 בטח אחי! הנה **`README.md`** מקצועי, חד ונקי ל-GitHub — פשוט תעתיק, שים את הצילום מסך ב-`assets/screenshot.png`, ותדחוף לריפו! 🚀
 
 ```markdown
