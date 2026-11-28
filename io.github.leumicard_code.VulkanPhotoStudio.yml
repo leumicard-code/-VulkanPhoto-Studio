@@ -1,0 +1,32 @@
+app-id: io.github.leumicard_code.VulkanPhotoStudio
+runtime: org.freedesktop.Platform
+runtime-version: '26.08'
+sdk: org.freedesktop.Sdk
+command: vulkanphoto-studio
+finish-args:
+  - --share=ipc
+  - --socket=wayland
+  - --socket=fallback-x11
+  - --device=dri
+  - --filesystem=home
+modules:
+  - name: vulkanphoto-studio
+    buildsystem: simple
+    build-commands:
+      - install -Dm755 target/release/vulkanphoto-studio /app/bin/vulkanphoto-studio
+      - install -Dm644 packaging/io.github.leumicard_code.VulkanPhotoStudio.desktop /app/share/applications/io.github.leumicard_code.VulkanPhotoStudio.desktop
+      - install -Dm644 assets/icons/io.github.leumicard_code.VulkanPhotoStudio.svg /app/share/icons/hicolor/scalable/apps/io.github.leumicard_code.VulkanPhotoStudio.svg
+      - install -Dm644 packaging/io.github.leumicard_code.VulkanPhotoStudio.metainfo.xml /app/share/metainfo/io.github.leumicard_code.VulkanPhotoStudio.metainfo.xml
+      - install -Dm644 LICENSE /app/share/licenses/vulkanphoto-studio/LICENSE
+    sources:
+      - type: dir
+        path: ..
+        skip:
+          - target/debug
+          - target/generate-rpm
+          - target/release/deps
+          - target/release/build
+          - target/release/incremental
+          - flatpak/build-dir
+          - flatpak/repo
+          - flatpak/.flatpak-builder
